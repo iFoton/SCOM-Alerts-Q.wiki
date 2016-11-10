@@ -11,5 +11,13 @@ Where **PATH** is where you place script and **X** is number of resolution state
 For example I create `Ignored (200)` resolution state.
 
 ## 2. SQL Part
-## 3. Queue Handler Part
+### a. Create Data Base
+You should create DB for the Queue. In my enviroment I create DB in SCOM Operational DB instance. It good place because the Queue DB gets information from SCOM DB.
+### b. Fill DB
+You should create tables and views in that DB. Also create two triggers for `AlertsQueue` table.
+###### All necessary T-SQL queries placed in sql project.
 
+## 3. Handler Part
+### a. Place Handler Script
+Choose any server and copy to them `GetFromQ.ps1`, `config.xml`, `template.xsl`.
+b. Set
