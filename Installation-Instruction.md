@@ -20,4 +20,7 @@ You should create tables and views in that DB. Also create two triggers for `Ale
 ## 3. Handler Part
 ### a. Place Handler Script
 Choose any server and copy to them `GetFromQ.ps1`, `config.xml`, `template.xsl`.
-b. Set
+### b. Setup
+Fill `config.xml` with SQL connection string, e-mail adress, and SMTP server.
+### c. Scheduling
+Create scheduled task for running `GetFromQ.ps1`. 
